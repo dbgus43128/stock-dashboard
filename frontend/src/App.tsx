@@ -24,7 +24,7 @@ function calcPastCount(points: ChartDataPoint[]) {
   return firstPredIdx === -1 ? points.length : firstPredIdx;
 }
 
-const API_BASE = import.meta.env.VITE_API_BASE ?? 'http://127.0.0.1:8000';
+const API_BASE = import.meta.env.VITE_API_BASE ?? 'http://127.0.0.1:8001';
 
 export default function App() {
   const [stocks, setStocks] = useState<Stock[]>([]);
