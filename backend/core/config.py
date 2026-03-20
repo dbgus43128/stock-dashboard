@@ -10,9 +10,6 @@ class Settings(BaseSettings):
 
     ALLOWED_ORIGINS: str = ""
 
-    MODEL_SHORT_PATH: str = "artifacts/xgb_short.json"
-    MODEL_LONG_PATH: str = "artifacts/xgb_long.json"
-    
 
     @field_validator("ALLOWED_ORIGINS", mode="before")
     @classmethod
